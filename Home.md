@@ -34,5 +34,5 @@ OOO는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유
 
 ### [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 ### [컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98)
-### [회의록](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+### [회의록](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/4.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ---
