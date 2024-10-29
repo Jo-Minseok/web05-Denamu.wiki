@@ -30,6 +30,12 @@ OOO는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유
 |---|---|---|---|---|
 |<img src="https://avatars.githubusercontent.com/u/63047990?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/79460319?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/143400940?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/99482796?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/18231524?v=4" width="100" height="100"/>
 |[J103 박무성](https://github.com/CodeVac513)|[J152 안성윤](https://github.com/asn6878)|[J222 정명기](https://github.com/jungmyunggi?tab=repositories)|[J235 조민석](https://github.com/Jo-Minseok)|[J249 채준혁](https://github.com/junyeokk)|
+## 06 -  [팀원 역할](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/%ED%8C%80%EC%9B%90%EC%97%AD%ED%95%A0)
+
+**팀장** : 안성윤  
+**GitHub Wiki관리자** : 정명기  
+**노션 관리자** : 채준혁  
+**소통&Github Project 보드관리자** : 조민석
 
 
 ### [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
