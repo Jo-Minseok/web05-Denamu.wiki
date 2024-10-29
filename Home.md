@@ -5,7 +5,10 @@
 ## 03 - 사용자 메뉴얼
 ## 04 - 참여하기
 ## 05 - 팀원 소개
-
+|BE|BE|FE|BE|FE|
+|---|---|---|---|---|
+|<img src="https://avatars.githubusercontent.com/u/63047990?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/79460319?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/143400940?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/99482796?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/18231524?v=4" width="100" height="100"/>
+|[J103 박무성](https://github.com/CodeVac513)|[J152 안성윤](https://github.com/asn6878)|[J222 정명기](https://github.com/jungmyunggi?tab=repositories)|[J235 조민석](https://github.com/Jo-Minseok)|[J249 채준혁](https://github.com/junyeokk)|
 
 
 ### [팀원 소개](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/1.-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
