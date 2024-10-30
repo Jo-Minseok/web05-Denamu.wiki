@@ -1,10 +1,10 @@
-# 🖥️ Team - OOO
+# 🖥️ Team - 데나무
 
 ## 💡 01 - 소개
 
->개발자를 위한 블로그 플렛폼 OOO
+>개발자를 위한 블로그 플렛폼 데나무
 
-OOO는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유익한 정보를 한눈에 확인할 수 있는 플랫폼입니다.  
+데나무는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유익한 정보를 한눈에 확인할 수 있는 플랫폼입니다.  
 
 ## 02 - 기능
 ### 개인 블로그 등록 기능
@@ -26,10 +26,11 @@ OOO는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유
 ## 04 - 참여하기
 [OOO 참여하기]()
 ## 05 - 팀원 소개
-|BE|BE|FE|BE|FE|
-|---|---|---|---|---|
-|<img src="https://avatars.githubusercontent.com/u/63047990?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/79460319?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/143400940?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/99482796?v=4" width="100" height="100"/>|<img src="https://avatars.githubusercontent.com/u/18231524?v=4" width="100" height="100"/>
-|[J103 박무성](https://github.com/CodeVac513)|[J152 안성윤](https://github.com/asn6878)|[J222 정명기](https://github.com/jungmyunggi?tab=repositories)|[J235 조민석](https://github.com/Jo-Minseok)|[J249 채준혁](https://github.com/junyeokk)|
+| **Backend** | **Backend** | **Frontend** | **Backend** | **Frontend** |
+|:-----------:|:-----------:|:------------:|:-----------:|:------------:|
+| <img src="https://avatars.githubusercontent.com/u/63047990?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/79460319?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/143400940?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/99482796?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/18231524?v=4" width="100" height="100"/> |
+| [**J103 박무성**](https://github.com/CodeVac513) | [**J152 안성윤**](https://github.com/asn6878) | [**J222 정명기**](https://github.com/jungmyunggi?tab=repositories) | [**J235 조민석**](https://github.com/Jo-Minseok) | [**J249 채준혁**](https://github.com/junyeokk) |
+
 ## 06 -  [팀원 역할](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/%ED%8C%80%EC%9B%90%EC%97%AD%ED%95%A0)
 
 **팀장** : 안성윤  
