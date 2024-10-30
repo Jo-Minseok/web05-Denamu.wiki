@@ -1,7 +1,6 @@
 # 🎍 개발자들의 이야기가 자라나는 곳, 데나무
-
+![데나무](https://github.com/user-attachments/assets/5da86b1f-8747-455c-8e81-1e81c79178f0)
 ## 💡 01 - 소개
-
 >개발자를 위한 블로그 플렛폼 데나무
 
 데나무는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유익한 정보를 한눈에 확인할 수 있는 플랫폼입니다.  
@@ -51,6 +50,8 @@
 #### 역할 : 노션관리
 #### GitHub : https://github.com/junyeokk
 ---
+
+### 팀 노션
 
 #### [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 #### [컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98)
