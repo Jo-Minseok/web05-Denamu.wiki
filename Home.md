@@ -1,15 +1,23 @@
 # 🎍 개발자들의 이야기가 자라나는 곳, 데나무
-![데나무](https://github.com/user-attachments/assets/5da86b1f-8747-455c-8e81-1e81c79178f0)
+
+<div align = 'center'>
+<img src="https://github.com/user-attachments/assets/5da86b1f-8747-455c-8e81-1e81c79178f0" width="1000" height="500"/>
+
+[팀 노션](https://balsam-barometer-716.notion.site/9-Web05-12de624056ec805aa368dcf042f4bea7?pvs=74) | [피그마](https://www.figma.com/design/RcFu9MLQigDPZRrDW19Uic/Denamu---Design?node-id=36-5&node-type=frame&t=IzLL9ahn668ZHBRA-0) | [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)   
+[컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98) | [회의록](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/4.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</div>
+
 ## 💡 01 - 소개
 >개발자를 위한 블로그 플렛폼 데나무
 
 데나무는 다양한 개발자들의 블로그를 모아 최신 기술 동향과 유익한 정보를 한눈에 확인할 수 있는 플랫폼입니다.  
 
 ## ⚙️ 02 - 기능
-### 개인 블로그 등록 기능
+### 개인 블로그 등록
 - 블로그의 rss를 등록하므로 해당 플렛폼에 개인의 블로그를 등록할 수 있습니다.
 
-### 블로그 모아보기 기능
+### 블로그 최신글 모아보기
 - 트랜드/최신순으로 정렬된 기술 블로그를 하나의 플렛폼에서 접근할 수 있습니다.   
 이를 통해 정보를 찾기 위해 다른 플렛폼을 옮겨 다닐 필요없이 한번에 확인이 가능해져 개발자들의 시간을 절약할 수 있습니다.
 
@@ -49,11 +57,4 @@
 #### 목표/한마디 : 
 #### 역할 : 노션관리
 #### GitHub : https://github.com/junyeokk
----
-
-### 팀 노션
-
-#### [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-#### [컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98)
-#### [회의록](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/4.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ---
