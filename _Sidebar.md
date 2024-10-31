@@ -11,7 +11,7 @@
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">⛩️ 컨벤션</a></li>
 </ul>
 
-<h1>회의록 (데일리 스크럼, 지속적인 회의)</h1>
+<h1>회의록</h1>
 <h3>1주차</h3>
 <ul>
   <li><a href="">[전체] 10/28(월)</a></li>
