@@ -11,17 +11,13 @@
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">⛩️ 컨벤션</a></li>
 </ul>
 
-<h1>학습 정리</h1>
-<ul>
-  <li><a href="">🌱 우리 팀의 환경에서 적합한 패키지 매니저는 무엇일까?</a></li>
-</ul>
-
-<h1>회의록</h1>
+<h1>회의록 (데일리 스크럼, 지속적인 회의)</h1>
+<h2>1주차
 <ul>
   <li><a href="">[전체] 10/28(월)</a></li>
   <li><a href="">[전체] 10/29(화)</a></li>
-  <li><a href="">[전체] 10/28(월)</a></li>
-  <li><a href="">[전체] 10/29(화)</a></li>
+  <li><a href="">[전체] 10/30(수)</a></li>
+  <li><a href="">[전체] 10/31(목)</a></li>
 </ul>
 
 <h1>[공통] 개발 기록</h1>
@@ -31,12 +27,56 @@
 </ul>
 
 <h1>[명기] 개발 기록</h1>
+<ul>
+  <li><a href="">🐟</a></li>
+</ul>
 
 <h1>[준혁] 개발 기록</h1>
+<ul>
+  <li><a href="">🌱</a></li>
+</ul>
 
 <h1>[무성] 개발 기록</h1>
+<ul>
+  <li><a href="">🏃‍♂️</a></li>
+</ul>
 
 <h1>[성윤] 개발 기록</h1>
+<ul>
+  <li><a href="">☄️</a></li>
+</ul>
 
 <h1>[민석] 개발 기록</h1>
+<ul>
+  <li><a href="">🍎</a></li>
+</ul>
 
+<h1>팀 회고</h1>
+<ul>
+  <li><a href="">☕ 1주차</a></li>
+  <li><a href="">☕ 2주차</a></li>
+  <li><a href="">☕ 3주차</a></li>
+  <li><a href="">☕ 4주차</a></li>
+  <li><a href="">☕ 5주차</a></li>
+  <li><a href="">☕ 6주차</a></li>
+</ul>
+
+<h1>개인 회고</h1>
+<ul>
+  <li><a href="">⏳ 1주차</a></li>
+  <li><a href="">⏳ 2주차</a></li>
+  <li><a href="">⏳ 3주차</a></li>
+  <li><a href="">⏳ 4주차</a></li>
+  <li><a href="">⏳ 5주차</a></li>
+  <li><a href="">⏳ 6주차</a></li>
+</ul>
+
+<h1>멘토링 일지</h1>
+<ul>
+  <li><a href="">📝 1주차</a></li>
+  <li><a href="">📝 2주차</a></li>
+  <li><a href="">📝 3주차</a></li>
+  <li><a href="">📝 4주차</a></li>
+  <li><a href="">📝 5주차</a></li>
+  <li><a href="">📝 6주차</a></li>
+</ul>
