@@ -31,31 +31,31 @@
 | <img src="https://avatars.githubusercontent.com/u/63047990?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/79460319?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/143400940?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/99482796?v=4" width="100" height="100"/> | <img src="https://avatars.githubusercontent.com/u/18231524?v=4" width="100" height="100"/> |
 | **J103 박무성** | **J152 안성윤** | **J222 정명기** | **J235 조민석** | **J249 채준혁** |
 
-## 🏃‍♂️ J103 박무성
+### 🏃‍♂️ J103 박무성
 - 목표/한마디 : 열린 자세로 배우기 
 - 역할 : 당일 팀 활동 내용 정리
 - GitHub : https://github.com/CodeVac513
 ---
 
-## ☄️ J152 안성윤
+### ☄️ J152 안성윤
 - 목표/한마디 : 바로 서버 정상화
 - 역할 : 팀장 
 - GitHub : https://github.com/asn6878
 ---
 
-## 🐟 J222 정명기
+### 🐟 J222 정명기
 - 목표/한마디 : 좋은사람들과 좋은시간
 - 역할 : GitHub Wiki관리
 - GitHub : https://github.com/jungmyunggi
 - 개인 블로그 : https://tunaspace.tistory.com/
 ---
-## 🍎 J235 조민석
+### 🍎 J235 조민석
 - 목표/한마디 : 12월 6일 런칭 이후 서버 예외 0, 서버 꺼짐 0회
 - 역할 : GitHub Project 관리
 - GitHub : https://github.com/Jo-Minseok
 - 개인블로그 : https://velog.io/@seok3765/posts
 ---
-## 🌱 J249 채준혁
+### 🌱 J249 채준혁
 - 목표/한마디 : 완벽보다 완성
 - 역할 : 노션관리
 - GitHub : https://github.com/junyeokk
