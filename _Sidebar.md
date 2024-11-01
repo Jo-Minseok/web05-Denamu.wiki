@@ -16,7 +16,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/10%E2%80%9028-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 10/28(월)</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/10%E2%80%9029-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 10/29(화)</a></li>
-  <li><a href="">[전체] 10/30(수)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/10%E2%80%9030-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 10/30(수)</a></li>
   <li><a href="">[전체] 10/31(목)</a></li>
 </ul>
 <h3>2주차</h3>
