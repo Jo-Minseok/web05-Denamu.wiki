@@ -1,7 +1,7 @@
 <h1>소개</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki">🎋 프로젝트 소개</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/팀원 소개">🤼 팀원 소개</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki">🤼 팀원 소개</a></li>
   <li><a href="">👩🏻‍🎤 기술스택 소개</a></li>
 </ul>
 
