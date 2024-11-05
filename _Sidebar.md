@@ -63,7 +63,7 @@
 
 <h1>[준혁] 학습 정리</h1>
 <ul>
-  <li><a href="">🌱</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80-lazy-loading">🌱 이미지 Lazy Loading</a></li>
 </ul>
 
 <h1>[무성] 학습 정리</h1>
