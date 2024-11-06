@@ -23,7 +23,7 @@
 <h3>2주차</h3>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9004-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/4(월)</a></li>
-  <li><a href="">[전체] 11/5(화)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9005-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/5(화)</a></li>
   <li><a href="">[전체] 11/6(수)</a></li>
   <li><a href="">[전체] 11/7(목)</a></li>
 </ul>
