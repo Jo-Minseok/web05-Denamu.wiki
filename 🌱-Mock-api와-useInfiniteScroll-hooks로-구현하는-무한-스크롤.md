@@ -239,4 +239,4 @@ LoadingIndicator 컴포넌트를 통해 데이터 로딩 상태를 시각적으�
 
 ## 결과
 
-[[무제.mov](https://prod-files-secure.s3.us-west-2.amazonaws.com/91f82ee0-2609-4f82-8f1b-0022e71d13fc/31dc366a-369e-4c80-a2e9-6c4b2aab96a5/%E1%84%86%E1%85%AE%E1%84%8C%E1%85%A6.mov)](https://prod-files-secure.s3.us-west-2.amazonaws.com/91f82ee0-2609-4f82-8f1b-0022e71d13fc/31dc366a-369e-4c80-a2e9-6c4b2aab96a5/%E1%84%86%E1%85%AE%E1%84%8C%E1%85%A6.mov)
+https://github.com/user-attachments/assets/67d973cc-fbf4-46e0-830a-a9ff175ff4a2
