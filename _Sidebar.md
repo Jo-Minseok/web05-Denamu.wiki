@@ -60,7 +60,7 @@
 <h1>[명기] 학습 정리</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%90%9F-react%E2%80%90testing%E2%80%90library-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95">🐟 react-testing-library 기본 사용법</a></li>
-<li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%90%9F-Framer%E2%80%90motion-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95">🐟Framer-motion 기본 사용법</a></li>
+<li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%90%9F-Framer%E2%80%90motion-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95">🐟 framer-motion 기본 사용법</a></li>
 </ul>
 
 <h1>[준혁] 학습 정리</h1>
