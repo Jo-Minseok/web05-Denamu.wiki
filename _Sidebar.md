@@ -105,7 +105,7 @@
 
 <h1>멘토링 일지</h1>
 <ul>
-  <li><a href="">📝 1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">📝 1주차</a></li>
   <li><a href="">📝 2주차</a></li>
   <li><a href="">📝 3주차</a></li>
   <li><a href="">📝 4주차</a></li>
