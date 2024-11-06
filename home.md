@@ -4,8 +4,7 @@
 
 <img src="https://github.com/user-attachments/assets/ab23918c-d74c-46ff-89db-9e1dde790560" width="1000"/>
 
-[팀 노션](https://balsam-barometer-716.notion.site/9-Web05-12de624056ec805aa368dcf042f4bea7?pvs=74) | [피그마](https://www.figma.com/design/RcFu9MLQigDPZRrDW19Uic/Denamu---Design?node-id=36-5&node-type=frame&t=IzLL9ahn668ZHBRA-0) | [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)   
-[컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98) | [회의록](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/4.-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+[팀 노션](https://balsam-barometer-716.notion.site/9-Web05-12de624056ec805aa368dcf042f4bea7?pvs=74) | [피그마](https://www.figma.com/design/RcFu9MLQigDPZRrDW19Uic/Denamu---Design?node-id=36-5&node-type=frame&t=IzLL9ahn668ZHBRA-0) | [그라운드 룰](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/2.-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0) | [컨벤션](https://github.com/boostcampwm-2024/web05-ThreeR/wiki/3.-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 </div>
 
