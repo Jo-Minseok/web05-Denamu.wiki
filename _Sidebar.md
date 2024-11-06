@@ -65,6 +65,8 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80-lazy-loading">🌱 이미지 Lazy Loading</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-clsx%EC%99%80-tailwind%E2%80%90merge%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-className-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-%ED%95%A8%EC%88%98">🌱 clsx와 tailwind-merge로 구현하는 className 유틸리티 함수</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-Mock-api%EC%99%80-useInfiniteScroll-hooks%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4
+">🌱 Mock api와 useInfiniteScroll hooks로 구현하는 무한 스크롤</a></li>
 </ul>
 
 <h1>[무성] 학습 정리</h1>
