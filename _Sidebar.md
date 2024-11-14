@@ -87,8 +87,8 @@
 
 <h1>팀 회고</h1>
 <ul>
-  <li><a href="">☕ 1주차</a></li>
-  <li><a href="">☕ 2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 2주차</a></li>
   <li><a href="">☕ 3주차</a></li>
   <li><a href="">☕ 4주차</a></li>
   <li><a href="">☕ 5주차</a></li>
@@ -97,7 +97,7 @@
 
 <h1>개인 회고</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">⏳ 1주차</a></li>
+  <li><a href="">⏳ 1주차</a></li>
   <li><a href="">⏳ 2주차</a></li>
   <li><a href="">⏳ 3주차</a></li>
   <li><a href="">⏳ 4주차</a></li>
