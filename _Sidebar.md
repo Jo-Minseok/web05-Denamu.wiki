@@ -37,10 +37,10 @@
 </ul>
 <h3>4주차</h3>
 <ul>
-  <li><a href="">[전체] 11/18(월)</a></li>
-  <li><a href="">[전체] 11/19(화)</a></li>
-  <li><a href="">[전체] 11/20(수)</a></li>
-  <li><a href="">[전체] 11/21(목)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9018-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/18(월)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/19(화)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9020-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/20(수)</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9021-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/21(목)</a></li>
 </ul>
 <h3>5주차</h3>
 <ul>
