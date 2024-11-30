@@ -90,17 +90,36 @@
 
 <h1>[무성] 기술 공유</h1>
 <ul>
-  <li><a href="">🏃‍♂️</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/k8s-pod-e3d7c4bb728b42f69c845084e8350877?pvs=4">🏃‍♂️ k8s pod 사용해보기</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/Promise-49e1a68787d04f09a3eb9df640c48311?pvs=4">🏃‍♂️ Promise 동작 이해하기</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/SMTP-e9f162ec58ba496cbb64885513bcd136?pvs=4">🏃‍♂️ SMTP를 가볍게 알아보자</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/postman-test-d54fce8bdb314095940c618e3026dfef?pvs=4">🏃‍♂️ postman test는 어떻게 하는 걸까?</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/5450ae691bf847718a36009e9f2ace0f?pvs=4">🏃‍♂️ 쿠키와 보안</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/Nest-js-d7207a32fbb746889ff237ddc1e235f5?pvs=4">🏃‍♂️ Nest.js 이해하기</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/Nest-a0de1e41752847a58ba75b5cf81d733f?pvs=4">🏃‍♂️ Nest 환경에서 로깅 시스템을 구축해보자</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/CI-CD-41394a748a184a6682baf0b631b7197a?pvs=4">🏃‍♂️ CI/CD 흐름 이해하기</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/9625a07d73774695a265ed4a2fc369ff?pvs=4">🏃‍♂️ 인프라 흐름 이해하기</a></li>
 </ul>
 
 <h1>[성윤] 기술 공유</h1>
 <ul>
-  <li><a href="">☄️</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Single-VS-Multi-148f2bc779e846fca4a81eb1c2cdd14c?pvs=4">☄️ Single 스레드 VS Multi 스레드</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/MySQL-43610ae4c6cc415aa38d7d7c6739dceb?pvs=4">☄️ MySQL 풀텍스트 인덱스로 검색 구현하기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/NGINX-f757c1eff426490c8e8025577b7ffd4b?pvs=4">☄️ NGINX를 사용해 프록시 서버 구축하기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/VPC-Subnet-5a0d3063f4074098b58fb6c1828bd433?pvs=4">☄️ VPC 및 Subnet을 활용한 클라우드 서버 구축</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/PM2-b1b5a01ea8994c0ebedd10911211c429?pvs=4">☄️ PM2를 사용해 여러개의 서비스를 한번에 실행하기</a></li>
+
 </ul>
 
 <h1>[민석] 기술 공유</h1>
 <ul>
-  <li><a href="">🍎</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Message-Queue-a01ae3114ed3493abee837c76cb5209c?pvs=4">🍎 Message Queue</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/Polling-vs-Server-Sent-Event-vs-WebSocket-QUIC-38bb6b37e0224e88a25cb6e9afe0590d?pvs=4">🍎 Polling vs Server Sent Event vs WebSocket, QUIC</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/HTTPS-524c68b755a94fba8de20fae52118e32?pvs=4">🍎 HTTPS</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/Redis-fbb75f9c69934c1a9d1931f3cf7bec49?pvs=4">🍎 Redis</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/NodeJS-ORM-e5cfc1c79376467fbf3359e196b510f8?pvs=4">🍎 NodeJS ORM 차이점</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/DB-a3f2437e50474c4c99dcf7b83f421b71?pvs=4">🍎 외부에서 내부 DB 접속법</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/7dbcc0572f7d48a98ff67d48804e775c?pvs=4">🍎 환경변수 모듈들</a></li>
 </ul>
 
 <h1>팀 회고</h1>
