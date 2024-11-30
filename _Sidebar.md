@@ -37,17 +37,17 @@
 </ul>
 <h3>4주차</h3>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9018-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/18(월)</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9019-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/19(화)</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9020-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/20(수)</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/11%E2%80%9021-%ED%9A%8C%EC%9D%98%EB%A1%9D">[전체] 11/21(목)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Week-4-81ca21d0b153460ab6c71f1825c9b1f3?pvs=4">[전체] 11/18(월)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day17-dde00b4a9edf49d2964983d76302bbec?pvs=4">[전체] 11/19(화)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day18-78eb00f55178410091b35a06142fc654?pvs=4">[전체] 11/20(수)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day19-b9b97fa501554b8880120308912a979d?pvs=4">[전체] 11/21(목)</a></li>
 </ul>
 <h3>5주차</h3>
 <ul>
-  <li><a href="">[전체] 11/25(월)</a></li>
-  <li><a href="">[전체] 11/26(화)</a></li>
-  <li><a href="">[전체] 11/27(수)</a></li>
-  <li><a href="">[전체] 11/28(목)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Week5-3bc0c0dd27aa4ca1962d4bd33c576318?pvs=4">[전체] 11/25(월)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day22-e0dc9f47bb6740bba746dd0c08420eb2?pvs=4">[전체] 11/26(화)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day23-d90968ecab0447c7b684855136e21d96?pvs=4">[전체] 11/27(수)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day24-a102874113ac46969d566ba7cf5432df?pvs=4">[전체] 11/28(목)</a></li>
 </ul>
 <h3>6주차</h3>
 <ul>
