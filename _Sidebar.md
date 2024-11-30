@@ -86,7 +86,7 @@
   <li><a href="https://balsam-barometer-716.notion.site/React-Query-2-useQuery-13ee624056ec803a9e86f6387dd038ae?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 2: useQuery</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/React-Query-3-useInfiniteQuery-13ee624056ec80908c04f63f26334683?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 3: useInfiniteQuery</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/React-Query-5-useQuery-useMutation-14ae624056ec80c289d1c43ac09d9638?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 5: useQuery, useMutation 차이</a></li>
-
+</ul>
 
 <h3>[무성] 기술 공유</h3>
 <ul>
