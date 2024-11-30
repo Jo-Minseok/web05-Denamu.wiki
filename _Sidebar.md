@@ -88,7 +88,7 @@
   <li><a href="https://balsam-barometer-716.notion.site/React-Query-5-useQuery-useMutation-14ae624056ec80c289d1c43ac09d9638?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 5: useQuery, useMutation 차이</a></li>
 
 
-<h1>[무성] 기술 공유</h1>
+<h3>[무성] 기술 공유</h3>
 <ul>
   <li><a href="https://balsam-barometer-716.notion.site/k8s-pod-e3d7c4bb728b42f69c845084e8350877?pvs=4">🏃‍♂️ k8s pod 사용해보기</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/Promise-49e1a68787d04f09a3eb9df640c48311?pvs=4">🏃‍♂️ Promise 동작 이해하기</a></li>
@@ -101,7 +101,7 @@
  <li><a href="https://balsam-barometer-716.notion.site/9625a07d73774695a265ed4a2fc369ff?pvs=4">🏃‍♂️ 인프라 흐름 이해하기</a></li>
 </ul>
 
-<h1>[성윤] 기술 공유</h1>
+<h3>[성윤] 기술 공유</h3>
 <ul>
   <li><a href="https://balsam-barometer-716.notion.site/Single-VS-Multi-148f2bc779e846fca4a81eb1c2cdd14c?pvs=4">☄️ Single 스레드 VS Multi 스레드</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/MySQL-43610ae4c6cc415aa38d7d7c6739dceb?pvs=4">☄️ MySQL 풀텍스트 인덱스로 검색 구현하기</a></li>
@@ -111,7 +111,7 @@
 
 </ul>
 
-<h1>[민석] 기술 공유</h1>
+<h3>[민석] 기술 공유</h3>
 <ul>
   <li><a href="https://balsam-barometer-716.notion.site/Message-Queue-a01ae3114ed3493abee837c76cb5209c?pvs=4">🍎 Message Queue</a></li>
 <li><a href="https://balsam-barometer-716.notion.site/Polling-vs-Server-Sent-Event-vs-WebSocket-QUIC-38bb6b37e0224e88a25cb6e9afe0590d?pvs=4">🍎 Polling vs Server Sent Event vs WebSocket, QUIC</a></li>
