@@ -124,11 +124,11 @@
 
 <h1>팀 회고</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 1주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 2주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 3주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 4주차</a></li>
-  <li><a href="">☕ 5주차</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day5-131e624056ec800394e7e92ae6bb001a?pvs=4">☕ 1주차</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day10-134e624056ec807f9b3ce613e78c7823?pvs=4">☕ 2주차</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day15-e91ff63a63a5445e9b3f056841410535?pvs=4">☕ 3주차</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day20-be52339e8f0148f18fca20e06c3fb05a?pvs=4">☕ 4주차</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day25-585e26ed39af4b198cf41fba105fe1c0?pvs=4">☕ 5주차</a></li>
   <li><a href="">☕ 6주차</a></li>
 </ul>
 
