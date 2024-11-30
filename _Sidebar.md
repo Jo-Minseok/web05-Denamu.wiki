@@ -57,18 +57,36 @@
   <li><a href="">[전체] 12/5(목)</a></li>
 </ul>
 
-<h1>[명기] 기술 공유</h1>
+<h1> 기술 공유 </h1>
+<h3>[명기] 기술 공유</h3>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%90%9F-react%E2%80%90testing%E2%80%90library-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95">🐟 react-testing-library 기본 사용법</a></li>
-<li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%90%9F-Framer%E2%80%90motion-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95">🐟 framer-motion 기본 사용법</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/react-testing-library-65bb1877157246a5bad7f0d94b977462?pvs=4">🐟 react-testing-library 기본 사용법</a></li>
+<li><a href="https://balsam-barometer-716.notion.site/framer-motion-bd7532c500f049478212ccf8d4f86818?pvs=4">🐟 framer-motion 기본 사용법</a>
+<li><a href="https://balsam-barometer-716.notion.site/SEO-b1cdf6c1ca01452682e921b92ca137b5?pvs=4">🐟 SEO에 대해서 알아보자</a>
+<li><a href="https://balsam-barometer-716.notion.site/shadcn-d1afd524d86c4e42b7c1fdcab20d1761?pvs=4">🐟 여러가지 디자인 라이브러리 및 shadcn</a>
+<li><a href="https://balsam-barometer-716.notion.site/99b8a2baeb4045beaae3976dcfd983fb?pvs=4">🐟 웹 접근성이란?</a>
+</li>
 </ul>
 
-<h1>[준혁] 기술 공유</h1>
+<h3>[준혁] 기술 공유</h3>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-%EC%9D%B4%EB%AF%B8%EC%A7%80-lazy-loading">🌱 이미지 Lazy Loading</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-clsx%EC%99%80-tailwind%E2%80%90merge%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-className-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-%ED%95%A8%EC%88%98">🌱 clsx와 tailwind-merge로 구현하는 className 유틸리티 함수</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%F0%9F%8C%B1-Mock-api%EC%99%80-useInfiniteScroll-hooks%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4">🌱 Mock api와 useInfiniteScroll hooks로 구현하는 무한 스크롤</a></li>
-</ul>
+  <li><a href="https://balsam-barometer-716.notion.site/debounce-api-147e624056ec80068224fb21ce3bb927?pvs=4">🌱 debounce로 검색 api 호출 지연시키기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Ellipsis-148e624056ec80109642e520b3082ed4?pvs=4">🌱 카드 크기 일관성을 위한 Ellipsis 처리 및 고정 높이 설정</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/147e624056ec80e39cd0d60805a4e7a8?pvs=4">🌱 브라우저 팝업 차단으로 인한 문제와 해결책</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/API-145e624056ec80e487c0c0d66c48bd2f?pvs=4">🌱 타입을 활용해 API로 전달되는 날짜 안전하게 포맷팅하기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/145e624056ec80e4b05ceece9b51c8e5?pvs=4">🌱 연속 실행이 필요한 비동기 작업에서의 고민</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Server-Sent-Events-144e624056ec806ab9ecda408ddbc73d?pvs=4">🌱 Server-Sent Events를 이용해 실시간으로 트렌드 게시글 표시하기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Fetch-mock-API-axios-mock-adapter-13ce624056ec806f980bec2c40a7bd67?pvs=4">🌱 Fetch 기반 mock API를 axios-mock-adapter로 마이그레이션 하기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/useInfiniteScroll-hooks-be7862bfc58c4a8582b5c24e6564c6d9?pvs=4">🌱 useInfiniteScroll hooks로 구현하는 무한 스크롤</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/lazy-loading-135e624056ec80db9f7ede89b956323d?pvs=4">🌱 이미지 lazy loading</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/clsx-tailwind-merge-className-135e624056ec807f88a3fbbd1d559dca?pvs=4">🌱 clsx와 tailwind-merge로 구현하는 className 유틸리티 함수</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/130e624056ec80b4abf0eb8190b0da6c?pvs=4">🌱 우리 팀의 환경에서 적합한 패키지 매니저는 무엇일까?</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/14ee624056ec80678b3bfcc0ffffdedb?pvs=4">🌱 프론트엔드 테스트 도입기</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/React-Query-1-React-Query-f1985bb3a6e04051805d70810940388e?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 1: React Query 소개</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/React-Query-2-useQuery-13ee624056ec803a9e86f6387dd038ae?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 2: useQuery</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/React-Query-3-useInfiniteQuery-13ee624056ec80908c04f63f26334683?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 3: useInfiniteQuery</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/React-Query-5-useQuery-useMutation-14ae624056ec80c289d1c43ac09d9638?pvs=4">🌱 React Query로 상태 관리와 성능 최적화하기 5: useQuery, useMutation 차이</a></li>
+
 
 <h1>[무성] 기술 공유</h1>
 <ul>
@@ -93,16 +111,6 @@
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0">☕ 4주차</a></li>
   <li><a href="">☕ 5주차</a></li>
   <li><a href="">☕ 6주차</a></li>
-</ul>
-
-<h1>개인 회고</h1>
-<ul>
-  <li><a href="">⏳ 1주차</a></li>
-  <li><a href="">⏳ 2주차</a></li>
-  <li><a href="">⏳ 3주차</a></li>
-  <li><a href="">⏳ 4주차</a></li>
-  <li><a href="">⏳ 5주차</a></li>
-  <li><a href="">⏳ 6주차</a></li>
 </ul>
 
 <h1>멘토링 일지</h1>
