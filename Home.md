@@ -1,3 +1,4 @@
+#🎍 개발자들의 이야기가 자라나는 곳, 데나무
 <div align = 'center'>
 
 <img src="https://github.com/user-attachments/assets/ab23918c-d74c-46ff-89db-9e1dde790560" width="1000"/>
