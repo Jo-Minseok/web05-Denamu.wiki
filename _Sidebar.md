@@ -9,8 +9,8 @@
 
 <h1>팀 규칙</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/그라운드-룰">📏 그라운드 룰</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">⛩️ 컨벤션</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/그라운드-룰">😃 그라운드 룰</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">🤝 컨벤션</a></li>
 </ul>
 
 <h1>회의록</h1>
