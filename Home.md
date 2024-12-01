@@ -56,10 +56,10 @@ RSS 링크만으로 간편하게 블로그를 등록할 수 있어요. 등록된
 - React Query Caching
 - 무한 스크롤
 - debounce, lazy Loading을 통한 최적화
-- Zustand와 custom hooks를 이용한 상태 관리
-- WebSocket, SSE를 통한 실시간 데이터 처리
-- shadcn을 이용한 통합된 UI 스타일 구축
-- React Testing Library, Vitest를 이용한 테스트구축
+- Zustand, custom hooks을 통한 상태 관리
+- WebSocket, SSE, Polling을 통한 실시간 데이터 처리
+- shadcn 통합 UI 스타일 구축
+- React Testing Library, Vitest 테스트 구축
 
 
 ### BE
