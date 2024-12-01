@@ -81,3 +81,158 @@ Rollup은 프로덕션 빌드 시 번들링을 담당하고, 트리 쉐이킹을
 <br />
 
 TypeScript는 컴파일 단계에서 타입 관련 오류를 감지해 런타임 에러를 방지했습니다.
+
+---
+
+### 🛠️ State management
+
+> **Zustand + TanStack Query** (구 React Query)
+
+상태 관리 도구로 Zustand와 TanStack Query를 함께 사용합니다.
+
+<br />
+
+TanStack Query는 서버 상태 관리를 담당합니다. 자동 캐싱과 재검증 기능을 제공해 로딩, 에러와 같은 상태 플래그를 자동으로 관리합니다. 특히 무한 스크롤 구현 시 useState와 Fetch API를 사용할 때 발생하는 복잡한 상태 관리를 useInfiniteQuery를 통해 비교적 간단하고 직관적으로 관리할 수 있었습니다.
+
+<br />
+
+useInfiniteScrollQuery, useTrendingPosts와 같은 데이터 페칭 커스텀 훅에서 API 호출 관련 보일러플레이트 코드가 줄어들어 DX를 향상시킬 수 있었습니다.
+
+<br />
+
+Zustand는 클라이언트 상태 관리를 위해 선택했습니다. create 함수를 통해 상태를 선언하고 보일러플레이트가 적어 빠른 개발이 가능했습니다.
+
+---
+
+### 🛠️ Data fetching
+
+> **Axios**
+
+데이터 페칭 라이브러리로 Axios를 선택했습니다.
+
+<br />
+
+Axios는 응답 데이터를 자동으로 JSON으로 변환해주어 추가 변환 과정이 필요하지 않고, 에러 처리가 간편합니다.
+
+<br />
+
+axios-mock-adapter를 활용해 백엔드 API 개발 전에 목업 테스트를 수행할 수 있어 초기 개발 단계에서 프론트엔드 작업을 병행할 수 있었습니다.
+
+<br />
+
+Fetch API는 브라우저 내장 API로 별도의 설치가 필요 없다는 장점이 있지만, 위 이점들을 고려해 Axios를 선택했습니다.
+
+---
+
+### 🛠️ Routing
+
+> **React Router**
+
+라우팅 라이브러리로 React Router를 선택했습니다.
+
+<br />
+
+React Router는 리액트 생태계에서 사실상의 표준이었고, 프론트엔드 팀원 모두가 이전 프로젝트에서 사용한 경험이 있었습니다.
+
+<br />
+
+TanStack Router가 제공하는 타입 안정성과 자동 로딩/에러 처리 기능을 검토했지만 현재 프로젝트의 라우팅 구조가 단순하고 React Router로도 요구사항을 충분히 충족할 수 있어 채택하지 않았습니다.
+
+---
+
+### 🛠️ CSS Styling
+
+> **Tailwind CSS + Shadcn**
+
+CSS 스타일링 도구로 Tailwind CSS를 선택했습니다.
+
+<br />
+
+CSS-in-JS는 동적 스타일링에 강점이 있으나, 저희 프로젝트에서는 동적 스타일링의 필요성이 적었습니다. 또한 CSS-in-CSS가 성능면에서 우수해 배제했습니다.
+
+<br />
+
+SCSS와 Tailwind CSS를 비교했을 때, Tailwind CSS는 유틸리티 클래스를 통해 빠른 개발이 가능하고 JIT 컴파일러로 번들 크기를 최적화할 수 있었습니다. 반응형 디자인 구현이 직관적이라는 장점 또한 매력적이었습니다.
+
+<br />
+
+개발을 진행하면서 프론트엔드 개발자들 각각의 컴포넌트 디자인이 약간씩 달라 일관성 있는 관리가 필요함을 느꼈습니다. 이를 위해 Tailwind CSS 기반의 Shadcn을 도입했습니다. 
+
+<br />
+
+Shadcn은 라이브러리 설치 없이 컴포넌트 코드를 복사해서 사용할 수 있어 프로젝트에 유연하게 적용할 수 있었고 완성도 높은 디자인을 제공해 디자인에 대한 고민을 많이 줄여줌으로써 개발 생산성을 높일 수 있었습니다.
+
+---
+
+### 🛠️ Animation
+
+**Motion** (구 Framer Motion)
+
+애니메이션 라이브러리로 Motion을 선택했습니다.
+
+<br />
+
+Anime.js는 가벼운 용량과 다양한 대상에 대한 애니메이션 적용이 가능하지만, React와의 통합이 불편해 제외했습니다.
+
+<br />
+
+React Spring은 React와의 호환성이 좋고 useSpring 훅을 통한 유연한 구현이 가능하지만 학습 곡선이 높아 도입하기 어려웠습니다.
+
+<br />
+
+Motion은 직관적인 API를 제공하고 예제와 문서화가 잘 되어있어 빠른 개발이 가능합니다. 라이브러리 용량이 크다는 단점이 있으나, 개발 생산성을 위해 Motion을 선택했습니다.
+
+---
+
+### 🛠️ Hosting
+
+> **Netlify**
+
+배포 플랫폼으로 Netlify를 선택했습니다.
+
+<br />
+
+Netlify는 GitHub와의 연동을 통해 자동으로 지속적 배포를 세팅해주어 정말 간편하게 배포를 할 수 있었습니다.
+
+<br />
+
+SSL 인증서 자동 발급, 커스텀 도메인 연결, 빌드 자동화 등 필요한 기능을 모두 제공하면서도 무료 티어로 충분히 서비스 운영이 가능해 도입하게 되었습니다.
+
+---
+
+### 🛠️ Testing
+
+> **Vitest + React Testing Library**
+
+테스팅 도구로 Vitest와 React Testing Library를 선택했습니다.
+
+<br />
+
+Vitest는 Vite와 동일한 빌드 파이프라인을 사용해 별도의 설정이 필요하지 않습니다. Jest를 사용하는 경우 Babel 설정이 추가로 필요하지만, Vitest는 Vite의 설정을 그대로 활용할 수 있습니다.
+
+<br />
+
+React Testing Library는 사용자 관점에서 테스트 작성을 할 수 있어 비교적 신뢰성 있는 테스트 구현을 수행할 수 있었습니다.
+
+---
+
+### 🛠️ Git branch convention
+
+> **GitHub-flow**
+
+Git 브랜치 전략으로 GitHub Flow를 채택했습니다.
+
+<br />
+
+main 브랜치 외 고정 브랜치 없이 단순하게 브랜치 구조를 가져갑니다. 
+
+Issue가 생성되면 브랜치가 생성되고, PR Merge로 Issue가 종료되면 브랜치를 삭제합니다.
+
+<br />
+
+브랜치 명은 다음과 같은 규칙을 따릅니다.
+
+- 기능 개발: `feature/기능명`
+- 버그 수정: `fix/버그명`
+- 리팩토링: `refactor/리팩토링명`
+- 문서 작성: `docs/문서명`
