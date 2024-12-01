@@ -48,6 +48,17 @@ RSS 링크만으로 간편하게 블로그를 등록할 수 있어요. 등록된
 
 ## 기술적 도전
 
+### TEAM
+- 애자일 개발론 1주일 1회 시제품 개발
+- 코드 리뷰 PN 룰
+
 ### FE
+- React Query Caching
+- 무한 스크롤
+- debounce, lazy Loading을 통한 최적화
 
 ### BE
+- RSS crawling
+- SSE
+- Polling
+- WebSocket
