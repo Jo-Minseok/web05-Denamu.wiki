@@ -46,7 +46,7 @@ RSS 링크만으로 간편하게 블로그를 등록할 수 있어요. 등록된
 
 <img src="https://github.com/user-attachments/assets/e33fd9a8-ebd5-4c4c-87ee-60becb4c610b" alt="tech stack v2" >
 
-## 기술적 도전
+## 💪 기술적 도전
 
 ### TEAM
 - 애자일 개발론 1주일 1회 시제품 개발
@@ -62,3 +62,21 @@ RSS 링크만으로 간편하게 블로그를 등록할 수 있어요. 등록된
 - SSE
 - Polling
 - WebSocket
+
+## 👥 팀원 역할
+|  **Backend**   |     **Backend**      |        **Frontend**         |        **Backend**        |    **Frontend**     |
+|:--------------:| :------------------: | :-------------------------: | :-----------------------: | :-----------------: |
+| ![박무성][musung] |  ![안성윤][sungyun]  |     ![정명기][myeonggi]     |    ![조민석][minseok]     | ![채준혁][junhyeok] |
+| **[J103 박무성][musung_g]** | **[J152 안성윤][sungyun_g]** | **[J222 정명기][myeonggi_g]** | **[J235 조민석][minseok_g]** | **[J249 채준혁][junhyeok_g]** |
+| 당일 팀 활동 요약 담당 | 팀장<br>오프라인 미팅 장소 담당 | 노션 & Github Wiki 동기화 담당 | 멘토링 활동 담당<br>Github Project 칸반 보드 담당 | 노션 정리 담당  |
+
+[musung]: https://avatars.githubusercontent.com/u/63047990?v=4
+[sungyun]: https://avatars.githubusercontent.com/u/79460319?v=4
+[myeonggi]: https://avatars.githubusercontent.com/u/143400940?v=4
+[minseok]: https://avatars.githubusercontent.com/u/99482796?v=4
+[junhyeok]: https://avatars.githubusercontent.com/u/18231524?v=4
+[musung_g]: https://github.com/CodeVac513
+[sungyun_g]: https://github.com/asn6878
+[myeonggi_g]: https://github.com/jungmyunggi
+[minseok_g]: https://github.com/Jo-Minseok
+[junhyeok_g]: https://github.com/junyeokk
