@@ -51,7 +51,7 @@
 
 **FE**
 
-- React Query Caching을 통해 컴포넌트 로드 시간 단축
+- React Query Caching을 통해 컴포넌트 로딩 시간 단축
 - Image Lazy Loading을 도입하여 웹 사이트의 로딩 시간 단축
 - 무한 스크롤 도입
 
@@ -70,7 +70,7 @@
 
 🗝️: `자체 조회수`, `Long Polling`
 
-**FE**
+**FE**  
 [최신 피드 제공]
 
 **Long Polling vs Server Sent Event**
@@ -78,7 +78,7 @@
 - 선택 결과: Long Polling
 - 최신 피드는 서버에서 30분에 한 번씩만 업데이트 되기 때문에 Server Sent Event를 적용하기에는 접속 유지를 30분 동안 하고 있어야 하기에 낭비라고 판단했다. 오히려 30분의 긴 시간이라면 Long Polling이 더 효율적이라 판단했다.
 
-**BE**
+**BE**  
 [자체 조회수]
 
 - 조회수 기반으로 트렌드를 제공하는데, 사용자 판별을 하지 않는다면 부정한 방법으로 조회수 획득 가능
