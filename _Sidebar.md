@@ -7,7 +7,7 @@
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%ED%94%84%EB%A1%9C%EB%8D%95%ED%8A%B8-%EA%B8%B0%ED%9A%8D">🔥 프로덕트 기획</a></li>
 </ul>
 
-<h1>팀 규칙</h1>
+<h1>팀 문화</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/그라운드-룰">😃 그라운드 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98">🤝 컨벤션</a></li>
@@ -64,7 +64,7 @@
  <li><a href="https://balsam-barometer-716.notion.site/Promise-49e1a68787d04f09a3eb9df640c48311?pvs=4">🏃‍♂️ Promise 동작 이해하기</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/SMTP-e9f162ec58ba496cbb64885513bcd136?pvs=4">🏃‍♂️ SMTP를 가볍게 알아보자</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/postman-test-d54fce8bdb314095940c618e3026dfef?pvs=4">🏃‍♂️ postman test는 어떻게 하는 걸까?</a></li>
- <li><a href="https://balsam-barometer-716.notion.site/5450ae691bf847718a36009e9f2ace0f?pvs=4">🏃‍♂️ 쿠키와 보안</a></li>
+ <li><a href="https://balsam-barometer-716.notion.site/5450ae691bf847718a36009e9f2ace0f?pvs=4">🏃‍♂️ 쿠키와 보안 가볍게 이해하기</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/Nest-js-d7207a32fbb746889ff237ddc1e235f5?pvs=4">🏃‍♂️ Nest.js 이해하기</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/Nest-a0de1e41752847a58ba75b5cf81d733f?pvs=4">🏃‍♂️ Nest 환경에서 로깅 시스템을 구축해보자</a></li>
  <li><a href="https://balsam-barometer-716.notion.site/CI-CD-41394a748a184a6682baf0b631b7197a?pvs=4">🏃‍♂️ CI/CD 흐름 이해하기</a></li>
