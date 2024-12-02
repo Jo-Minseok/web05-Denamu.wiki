@@ -1,7 +1,7 @@
 <h1>소개</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki">🎋 프로젝트 소개</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki">🤼 팀원 소개</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki#-%ED%8C%80%EC%9B%90-%EC%97%AD%ED%95%A0">🤼 팀원 소개</a></li>
  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/FE%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EA%B7%BC%EA%B1%B0">🤔 [FE] 기술 선택 근거</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/BE%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D-%EA%B7%BC%EA%B1%B0">🤔 [BE] 기술 선택 근거</a></li>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%ED%94%84%EB%A1%9C%EB%8D%95%ED%8A%B8-%EA%B8%B0%ED%9A%8D">🔥 프로덕트 기획</a></li>
