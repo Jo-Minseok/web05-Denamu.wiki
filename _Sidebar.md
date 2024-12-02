@@ -103,7 +103,6 @@
 
 <h3>채준혁</h3>
 <ul>
-  <li><a href="https://balsam-barometer-716.notion.site/debounce-api-147e624056ec80068224fb21ce3bb927?pvs=4">🌱 debounce로 검색 api 호출 지연시키기</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/Ellipsis-148e624056ec80109642e520b3082ed4?pvs=4">🌱 카드 크기 일관성을 위한 Ellipsis 처리 및 고정 높이 설정</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/147e624056ec80e39cd0d60805a4e7a8?pvs=4">🌱 브라우저 팝업 차단으로 인한 문제와 해결책</a></li>
   <li><a href="https://balsam-barometer-716.notion.site/API-145e624056ec80e487c0c0d66c48bd2f?pvs=4">🌱 타입을 활용해 API로 전달되는 날짜 안전하게 포맷팅하기</a></li>
