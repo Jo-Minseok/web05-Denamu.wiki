@@ -95,7 +95,7 @@
 ### 실시간 트렌드 제공
 
 <div align="center">
-  <img src="https://private-user-images.githubusercontent.com/79460319/391570380-74703d28-5135-4d28-88b2-76967c85488b.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyMTMzNzgsIm5iZiI6MTczMzIxMzA3OCwicGF0aCI6Ii83OTQ2MDMxOS8zOTE1NzAzODAtNzQ3MDNkMjgtNTEzNS00ZDI4LTg4YjItNzY5NjdjODU0ODhiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjAzVDA4MDQzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRiM2YxZDRmNTQyYTY1M2Q5ODFiYWU3NjgxNjYxOTcwZDJmYjg2ZGFkMWQxY2U3ZDM4ODU3MWIzNjkyYjA5ZjcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.I7VzsVgkPgu7NtLUcBVc9tZiLeUqB7BV7eYuPXQol1M" alt="실시간 트렌드 제공 애니메이션 GIF">
+  <img src="https://github.com/user-attachments/assets/e6cfe56b-79ad-44b3-8eb9-100d65f910d7" alt="실시간 트렌드 제공 애니메이션 GIF">
 </div>
 
 > [!NOTE]
@@ -116,7 +116,7 @@
 ### 편리한 검색 시스템
 
 <div align="center">
-  <img src="https://private-user-images.githubusercontent.com/79460319/391570918-38687c31-92be-41e1-a50e-5e39f5c8f19f.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyMTMzNzgsIm5iZiI6MTczMzIxMzA3OCwicGF0aCI6Ii83OTQ2MDMxOS8zOTE1NzA5MTgtMzg2ODdjMzEtOTJiZS00MWUxLWE1MGUtNWUzOWY1YzhmMTlmLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjAzVDA4MDQzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTIwYmJiOWI3YTgxYWRlYThjODU5MTFiYzhjN2Y4ZTNiNmUzZTcxM2UyNjE4NTk5OWU2MmZhODAzYTEyYTZhOGYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.d4-DItvL3K9oyswCJYY_iCTaIagJYRbApSax-Mf06n8" alt="검색 결과 GIF">
+  <img src="https://github.com/user-attachments/assets/21ff1f47-e7f5-4fe4-a426-e8d14778ade9" alt="검색 결과 GIF">
 </div>
 
 > [!NOTE]
@@ -137,7 +137,7 @@
 ### 개발자 채팅
 
 <div align="center">
-  <img src="https://private-user-images.githubusercontent.com/79460319/391571552-7c913fd5-e6e9-442c-bb41-3a60677614cd.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyMTMzNzgsIm5iZiI6MTczMzIxMzA3OCwicGF0aCI6Ii83OTQ2MDMxOS8zOTE1NzE1NTItN2M5MTNmZDUtZTZlOS00NDJjLWJiNDEtM2E2MDY3NzYxNGNkLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjAzVDA4MDQzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTY2YzhkZGNmMzMwM2EzOGY4Y2JlM2I0YzAzYzBmOTY2MjZlNmRmMjBlZDMyOWZmN2E5YWE3NDIzODU5MjNjNzQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.L9o-pxa66s5cSoiMSKhMrrqVbsx5sdqNU_HCX-XoRmw" alt="개발자 채팅 GIF">
+  <img src="https://github.com/user-attachments/assets/033f0825-6c08-41bf-a5a9-35aa87fd018a" alt="개발자 채팅 GIF">
 </div>
 
 > [!NOTE]
@@ -160,7 +160,7 @@
 ### 차트 제공
 
 <div align="center">
-  <img src="https://private-user-images.githubusercontent.com/79460319/391785729-1a692e0a-4ef6-48bd-b2c1-5bd3bb5daf5d.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzMyMTMzNzgsIm5iZiI6MTczMzIxMzA3OCwicGF0aCI6Ii83OTQ2MDMxOS8zOTE3ODU3MjktMWE2OTJlMGEtNGVmNi00OGJkLWIyYzEtNWJkM2JiNWRhZjVkLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEyMDMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMjAzVDA4MDQzOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA4OWM0YmVjNzkxYmQ5MTA2MDRhMDNkY2VmMWVlNGVkYWYwYTE3ODY1YThmNjk2ZTRmNmU0M2M1YzdiOWEyODUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.FYZVqHUuegzf6vX9np41-WzujDHz-vJhH3pS3YcsN_o" alt="통계 그래프 GIF">
+  <img src="https://github.com/user-attachments/assets/e9736083-ac26-48b3-a130-6b031cd6eef9" alt="통계 그래프 GIF">
 </div>
 
 > [!NOTE]
