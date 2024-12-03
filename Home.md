@@ -20,8 +20,9 @@
 ### RSS 기반 블로그 구독
 
 <div align="center">
-  <img src="" alt="RSS 기반 FEED 크롤링 이미지">
+  <img src="https://github.com/user-attachments/assets/fcfe1175-62f6-49cd-8c84-6143a4cb2b44" alt="RSS 기반 FEED 크롤링 이미지">
 </div>
+
 
 > [!NOTE]
 > RSS 링크만으로 간편하게 블로그를 등록할 수 있어요. 등록된 블로그의 새로운 글이 30분 간격으로 자동 업데이트되어 데나무에 노출되어요.
@@ -62,7 +63,7 @@
 ### 최신 피드 제공
 
 <div align="center">
-  <img src="" alt="최신 피드 제공 Polling">
+  <img src="https://github.com/user-attachments/assets/f9017e23-c36a-4a26-8b9f-b4334aa2442f" alt="최신 피드 제공 Polling">
 </div>
 
 > [!NOTE]
