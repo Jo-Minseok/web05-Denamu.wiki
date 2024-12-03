@@ -125,8 +125,7 @@
 🗝️: `MySQL Full Text Index`, `Pagination`, `debounce`
 
 **FE**  
-- debounce 를 통해 매번 입력에 대한 검색 API를 호출하는 것이 아닌, API 호출 최적화  
-- debounce 를 통해 입력에 대한 검색 API 호출 최적화  
+- 매번 입력에 대한 검색 API를 호출하는 것이 아닌, debounce를 적용하여 API 호출 최적화
 - 페이지네이션과 검색 결과의 키워드 강조를 통해 사용자에게 판단하기 쉬운 검색 결과 제공
 
 **BE**
