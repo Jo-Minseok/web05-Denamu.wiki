@@ -42,8 +42,9 @@
 ### 무한 스크롤
 
 <div align="center">
-  <img src="" alt="무한 스크롤 GIF">
+  <img src="https://github.com/user-attachments/assets/26adfd20-1ca7-4c09-9975-73ba32518f16" alt="무한 스크롤 GIF">
 </div>
+
 
 > [!NOTE]
 > 모든 컨텐츠를 휠 스크롤 하나로 제공받을 수 있어요. 시간 상관 없이 데나무 서비스에 등록되었던 오래된 게시글 또한 확인할 수 있어요.
