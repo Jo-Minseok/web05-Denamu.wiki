@@ -175,7 +175,7 @@
 ### 완성도
 
 <div align="center">
-  <img src="" alt="테스트 결과">
+  <img src="https://github.com/user-attachments/assets/f9921906-57c2-45ed-839e-61d4d63c1bae" alt="테스트 결과">
 </div>
 
 > [!NOTE]
