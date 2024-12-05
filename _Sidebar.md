@@ -51,10 +51,10 @@
 </ul>
 <h3>6주차</h3>
 <ul>
-  <li><a href="">[전체] 12/2(월)</a></li>
-  <li><a href="">[전체] 12/3(화)</a></li>
-  <li><a href="">[전체] 12/4(수)</a></li>
-  <li><a href="">[전체] 12/5(목)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Week-6-6084630230b84fe18a21fdf9077ec00f?pvs=4">[전체] 12/2(월)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day27-7ba2476b00604456a2c7d8335aac8f81?pvs=4">[전체] 12/3(화)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day28-d4e2f79f96b245ea8a7697e210a0f738?pvs=4">[전체] 12/4(수)</a></li>
+  <li><a href="https://balsam-barometer-716.notion.site/Day29-d4a8ac51fd3d4c7682e6fb58907117ef?pvs=4">[전체] 12/5(목)</a></li>
 </ul>
 
 <h1> 기술 공유 </h1>
