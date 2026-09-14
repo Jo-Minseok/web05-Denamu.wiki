@@ -1,4 +1,4 @@
-URL: [https://denamu.site/](https://denamu.site/)  
+URL: [https://denamu.dev/](https://denamu.dev/)  
   
 TEAM E-MAIL: [boostcamp9web05@gmail.com ](boostcamp9web05@gmail.com )  
   
