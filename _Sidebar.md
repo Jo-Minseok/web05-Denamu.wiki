@@ -7,6 +7,12 @@
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/%ED%94%84%EB%A1%9C%EB%8D%95%ED%8A%B8-%EA%B8%B0%ED%9A%8D">🔥 프로덕트 기획</a></li>
 </ul>
 
+<h1>API 문서</h1>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/API-동작-원리">🔌 API 동작 원리</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/시스템-아키텍처-다이어그램">🏗️ 시스템 아키텍처 다이어그램</a></li>
+</ul>
+
 <h1>팀 문화</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki/그라운드-룰">😃 그라운드 룰</a></li>

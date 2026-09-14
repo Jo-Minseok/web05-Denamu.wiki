@@ -11,6 +11,11 @@
 </a>
 </div>
 
+## 📄 문서
+
+- [🔌 API 동작 원리](https://github.com/boostcampwm-2024/web05-Denamu/wiki/API-동작-원리) — 도메인별 API가 Client → Server → Infra로 동작하는 흐름을 카드로 정리
+- [🏗️ 시스템 아키텍처 다이어그램](https://github.com/boostcampwm-2024/web05-Denamu/wiki/시스템-아키텍처-다이어그램) — 전체 구조도, 인프라 큐·키 레퍼런스, 스케줄러, Socket.IO 이벤트 흐름
+
 ## 💪 기술적 도전
 
 > [!IMPORTANT]
