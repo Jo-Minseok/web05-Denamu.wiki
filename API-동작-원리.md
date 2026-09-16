@@ -174,7 +174,7 @@ Denamu의 API를 하나씩 뜯어, 요청이 `Client → Guard/Interceptor → C
 
 133개 API 전부가 예외 없이 통과하는 공통 파이프라인입니다.
 
-요청은 LoggingInterceptor·MetricsInterceptor·ValidationPipe를 거쳐 컨트롤러에 도달하고, 예외 발생 시에는 InternalExceptionsFilter·HttpExceptionsFilter가 일관된 에러 응답으로 변환합니다.
+요청은 LoggingInterceptor·MetricsInterceptor·ValidationPipe를 거쳐 컨트롤러에 도달하고, 예외 발생 시에는 InternalExceptionsFilter·HttpExceptionsFilter가 일관된 에러 응답으로 변환하고 로깅 후 운영진에게 Discord로 알림을 보냅니다.
 
 로깅·모니터링·입력 검증·에러 포맷을 API마다 각자 구현하지 않고 한 곳에서 강제하는 구조입니다.
 
@@ -708,7 +708,7 @@ feed-crawler가 방금 수집한 최신 피드를 조회합니다. 클라이언�
 
 ![[POST] /api/rss](images/api-architecture/cards/rss-01.png)
 
-블로그 RSS 등록을 신청합니다. 신청 접수 메일을 발송합니다.
+블로그 RSS 등록을 신청합니다. 신청 접수 메일을 발송함과 동시에 **운영진 Discord 채널로 접수 알림을 전송**해, 관리자가 이메일함을 계속 확인하지 않아도 신규 신청을 즉시 인지하고 심사할 수 있도록 했습니다.
 
 <a id="rss-02"></a>
 
@@ -1148,7 +1148,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/qna](images/api-architecture/cards/qna-01.png)
 
-문의를 등록합니다. 비회원도 등록할 수 있습니다.
+문의를 등록합니다. 비회원도 등록할 수 있습니다. 등록과 동시에 **운영진 Discord 채널로 알림을 전송**해, 답변 담당자가 새 문의를 즉시 확인하고 대응할 수 있도록 UX를 개선했습니다.
 
 <a id="qna-02"></a>
 
@@ -1180,7 +1180,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/qna/{id}/messages](images/api-architecture/cards/qna-05.png)
 
-문의에 추가 메시지를 남깁니다.
+문의에 추가 메시지(후속 질문)를 남깁니다. 이때도 **운영진 Discord 채널로 알림을 전송**해, 대화가 이어지는 동안 담당자가 놓치지 않고 즉시 대응할 수 있도록 했습니다.
 
 [목차로 돌아가기](#목차)
 
@@ -1278,7 +1278,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/reports/users/{userId}](images/api-architecture/cards/report-01.png)
 
-유저를 신고합니다.
+유저를 신고합니다. 신고 4종(유저/블로그/댓글/게시글)은 모두 접수와 동시에 **운영진 Discord 채널로 알림을 전송**하는 공통 로직을 거쳐, 운영진이 신고 내용을 이메일이나 관리자 페이지를 열어보지 않고도 즉시 확인해 대응할 수 있도록 UX를 개선했습니다.
 
 <a id="report-02"></a>
 
@@ -1286,7 +1286,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/reports/rss/{rssId}](images/api-architecture/cards/report-02.png)
 
-블로그를 신고합니다.
+블로그를 신고합니다. 신고 접수 시 [`report-01`](#report-01)과 동일하게 **운영진 Discord 채널로 즉시 알림**이 전송됩니다.
 
 <a id="report-03"></a>
 
@@ -1294,7 +1294,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/reports/comments/{commentId}](images/api-architecture/cards/report-03.png)
 
-댓글을 신고합니다.
+댓글을 신고합니다. 신고 접수 시 [`report-01`](#report-01)과 동일하게 **운영진 Discord 채널로 즉시 알림**이 전송됩니다.
 
 <a id="report-04"></a>
 
@@ -1302,7 +1302,7 @@ Prometheus가 스크레이핑하는 서버 메트릭을 노출합니다.
 
 ![[POST] /api/reports/feeds/{feedId}](images/api-architecture/cards/report-04.png)
 
-게시글을 신고합니다.
+게시글을 신고합니다. 신고 접수 시 [`report-01`](#report-01)과 동일하게 **운영진 Discord 채널로 즉시 알림**이 전송됩니다.
 
 [목차로 돌아가기](#목차)
 
